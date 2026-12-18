@@ -1,0 +1,20 @@
+{
+  "manifestVersion": 1,
+  "pages": {
+    "tool": {
+      "web": {
+        "entry": "tool.js",
+        "panelApi": 2,
+        "styles": [
+          "tool.css"
+        ]
+      }
+    }
+  },
+  "bindings": [
+    {
+      "surface": "tools",
+      "page": "tool"
+    }
+  ]
+}

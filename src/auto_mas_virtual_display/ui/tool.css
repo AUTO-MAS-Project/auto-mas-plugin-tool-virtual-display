@@ -1,0 +1,25 @@
+.vdd-tool .vdd-note {
+  color: var(--ant-color-text-secondary);
+  font-size: 13px;
+  margin-top: 14px;
+}
+
+.vdd-tool .vdd-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 28px 0 12px;
+}
+
+.vdd-tool .vdd-title {
+  margin-inline-end: auto;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.vdd-tool .vdd-message {
+  user-select: text;
+  cursor: text;
+  overflow-wrap: anywhere;
+}

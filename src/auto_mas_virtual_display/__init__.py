@@ -1,4 +1,4 @@
-"""AUTO-MAS virtual display plugin."""
+"""AUTO-MAS 虚拟显示器工具插件。"""
 
 from .plugin import PLUGIN
 

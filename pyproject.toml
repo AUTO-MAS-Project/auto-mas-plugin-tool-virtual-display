@@ -4,12 +4,12 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "auto-mas-virtual-display"
-version = "0.1.0b3.dev1"
-description = "AUTO-MAS virtual display ExtensionPlugin"
+version = "0.1.0b4.dev1"
+description = "Virtual display and desktop guard for AUTO-MAS on Windows"
 readme = "README.md"
 requires-python = ">=3.12"
 license = { file = "LICENSE" }
-dependencies = ["auto_mas_core==5.10.0b2.dev2"]
+dependencies = ["auto_mas_core==5.10.0b2.dev6", "psutil", "pywin32; sys_platform == 'win32'"]
 keywords = ["auto-mas-plugin", "auto-mas-id:virtual_display"]
 authors = [{ name = "AUTO-MAS Team" }]
 
@@ -19,6 +19,9 @@ Documentation = "https://doc.auto-mas.top/developer/"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.package-data]
+auto_mas_virtual_display = ["ui/*", "i18n/*.json"]
 
 [dependency-groups]
 dev = ["packaging>=24", "pytest>=8"]
