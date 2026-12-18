@@ -21,7 +21,9 @@ def _core_requirement() -> Requirement:
 def test_previous_host_is_rejected() -> None:
     requirement = _core_requirement()
     assert not requirement.specifier.contains(Version("5.10.0b1"), prereleases=True)
-    assert not requirement.specifier.contains(Version("5.10.0b2.dev1"), prereleases=True)
+    assert not requirement.specifier.contains(
+        Version("5.10.0b2.dev1"), prereleases=True
+    )
 
 
 def test_verified_dev_sdk_is_pinned() -> None:
