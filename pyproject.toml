@@ -4,13 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "auto-mas-virtual-display"
-version = "1.0.1"
+version = "1.0.2"
 description = "Virtual display and desktop guard for AUTO-MAS on Windows"
 readme = "README.md"
 requires-python = ">=3.12"
 license = "AGPL-3.0-or-later"
 license-files = ["LICENSE"]
-dependencies = ["auto_mas_core==5.10.0b2", "psutil", "pywin32; sys_platform == 'win32'"]
+dependencies = ["auto_mas_core==5.10.0b3", "psutil", "pywin32; sys_platform == 'win32'"]
 keywords = ["auto-mas-plugin", "auto-mas-id:virtual_display"]
 authors = [{ name = "AUTO-MAS Team" }]
 

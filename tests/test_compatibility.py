@@ -31,4 +31,5 @@ def test_release_sdk_is_pinned() -> None:
     assert not requirement.specifier.contains(
         Version("5.10.0b2.dev6"), prereleases=True
     )
-    assert requirement.specifier.contains(Version("5.10.0b2"), prereleases=True)
+    assert not requirement.specifier.contains(Version("5.10.0b2"), prereleases=True)
+    assert requirement.specifier.contains(Version("5.10.0b3"), prereleases=True)
