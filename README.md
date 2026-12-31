@@ -56,3 +56,8 @@ uv build
 ```
 
 自动测试使用替身模拟显示器和驱动。实机验收需在安装 Parsec VDD 的 Windows 设备上核对断屏、恢复、任务中确认和退出清理。
+
+## 维护更新日志
+
+用户可见改动请新增一个 [`changelog.d/` 碎片](changelog.d/README.md)，日常 PR 不改版本号和根日志。
+发版 PR 由维护者标记 `release` 后按现有版本约定运行 `python scripts/changelog.py collect`；标签本身不发布版本。
